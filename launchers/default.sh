@@ -14,6 +14,7 @@ dt-launchfile-init --quiet
 
 # launching app
 dt-launcher-default-${ROBOT_TYPE}
+dt-exec python3 -m "my_package.my_script"
 
 # ----------------------------------------------------------------------------
 # YOUR CODE ABOVE THIS LINE
